@@ -930,8 +930,8 @@ footer {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
-  gap: 35px;
+  grid-template-columns: 1.3fr .8fr 1fr 1fr 1.2fr;
+  gap: 25px;
   margin-bottom: 40px;
 }
 
@@ -1032,6 +1032,12 @@ footer {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media(max-width:1100px) {
+  .footer-grid {
+    grid-template-columns: repeat(3,1fr);
+  }
 }
 
 @media(max-width:900px) {
@@ -1312,8 +1318,6 @@ footer {
           ☎ Call Now
         </a>
       </div>
-
-      <!-- HIDDEN BOOKING FORM: OPENS ON BUTTON CLICK -->
 
       <div class="hero-booking-panel" id="heroBookingPanel">
         <div class="hero-booking-inner">
@@ -1799,6 +1803,16 @@ footer {
         <a href="#about">About Us</a>
         <a href="#areas">Service Areas</a>
         <a href="#pricing">Price List</a>
+      </div>
+
+      <!-- NEW BRAND SERVICES FOOTER SECTION -->
+
+      <div class="footer-col">
+        <h3>Brand Services</h3>
+        <a href="siemens-chimney-service.html">Siemens Chimney Service</a>
+        <a href="hafele-chimney-service.html">Häfele Chimney Service</a>
+        <a href="cata-chimney-service.html">CATA Chimney Service</a>
+        <p>Service enquiries for selected kitchen chimney models. Availability can be confirmed by contacting us.</p>
       </div>
 
       <div class="footer-col">
